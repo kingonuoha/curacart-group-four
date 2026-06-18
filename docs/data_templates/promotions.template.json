@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "promotions": [
+    {
+      "id": "promo_vitamins_20_off",
+      "title": "20% off Vitamins",
+      "eyebrow": "Special Offer",
+      "ctaLabel": "Shop Now",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "targetType": "category",
+      "targetIds": [
+        "cat_vitamins"
+      ],
+      "bannerIcon": "medication",
+      "startsAt": "2026-06-18T00:00:00.000Z",
+      "endsAt": null,
+      "enabled": true
+    }
+  ]
+}

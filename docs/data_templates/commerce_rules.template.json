@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "commerceRules": {
+    "currency": "NGN",
+    "currencySymbol": "₦",
+    "delivery": {
+      "label": "Free",
+      "fee": 0,
+      "freeDeliveryThreshold": 0
+    },
+    "tax": {
+      "enabled": false,
+      "rate": 0,
+      "label": "Taxes"
+    },
+    "cart": {
+      "defaultQuantity": 1,
+      "minimumQuantity": 1,
+      "maximumQuantityPerItem": 10,
+      "mergeDuplicateItems": true
+    },
+    "checkout": {
+      "createOrderStatus": "processing",
+      "clearCartAfterCheckout": true,
+      "allowCheckoutWhenCartEmpty": false
+    },
+    "orders": {
+      "idPrefix": "CC",
+      "defaultStatuses": [
+        "processing",
+        "delivered",
+        "cancelled"
+      ]
+    }
+  }
+}

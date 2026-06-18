@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "medicines": [
+    {
+      "id": "med_paracetamol_500",
+      "name": "Paracetamol 500mg",
+      "categoryId": "cat_pain_relief",
+      "categoryLabel": "Pain Relief",
+      "manufacturer": "GlaxoSmithKline",
+      "form": "Tablet",
+      "packSize": "20 Tablets",
+      "price": 2500,
+      "currency": "NGN",
+      "stockStatus": "in_stock",
+      "stockLabel": "In Stock",
+      "maxQuantityPerOrder": 10,
+      "isPopular": true,
+      "imageAssetId": "asset_med_paracetamol_500",
+      "shortDescription": "Common pain relief and fever-reducing medicine.",
+      "description": "Paracetamol is a common painkiller used to treat aches and pain. It can also be used to reduce a high temperature.",
+      "dosage": "Take 1-2 tablets every 4 to 6 hours as needed. Do not exceed 8 tablets in 24 hours.",
+      "warnings": [
+        "Follow the dosage instructions on the pack.",
+        "Speak to a pharmacist or doctor if symptoms persist."
+      ],
+      "requiresPrescription": false,
+      "enabled": true
+    },
+    {
+      "id": "med_vitamin_c_1000",
+      "name": "Vitamin C 1000mg",
+      "categoryId": "cat_vitamins",
+      "categoryLabel": "Vitamins",
+      "manufacturer": "CuraCare",
+      "form": "Capsule",
+      "packSize": "30s",
+      "price": 12000,
+      "currency": "NGN",
+      "stockStatus": "in_stock",
+      "stockLabel": "In Stock",
+      "maxQuantityPerOrder": 10,
+      "isPopular": true,
+      "imageAssetId": "asset_med_vitamin_c_1000",
+      "shortDescription": "Daily vitamin supplement.",
+      "description": "Vitamin C supplement for daily wellness support.",
+      "dosage": "Use as directed on the product label or by a healthcare professional.",
+      "warnings": [
+        "Do not exceed the recommended daily dose."
+      ],
+      "requiresPrescription": false,
+      "enabled": true
+    }
+  ]
+}

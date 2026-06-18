@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "cat_all",
+      "name": "All",
+      "icon": "apps",
+      "displayOrder": 0,
+      "enabled": true
+    },
+    {
+      "id": "cat_pain_relief",
+      "name": "Painkillers",
+      "icon": "pill",
+      "displayOrder": 1,
+      "enabled": true
+    },
+    {
+      "id": "cat_vitamins",
+      "name": "Vitamins",
+      "icon": "medication_liquid",
+      "displayOrder": 2,
+      "enabled": true
+    },
+    {
+      "id": "cat_antibiotics",
+      "name": "Antibiotics",
+      "icon": "vaccines",
+      "displayOrder": 3,
+      "enabled": true
+    },
+    {
+      "id": "cat_skincare",
+      "name": "Skincare",
+      "icon": "clean_hands",
+      "displayOrder": 4,
+      "enabled": true
+    }
+  ]
+}

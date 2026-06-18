@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "complianceContent": {
+    "generalMedicineDisclaimer": {
+      "title": "Medicine information",
+      "body": "Medicine information in this app is for shopping reference only. Always follow the product label and speak with a qualified healthcare professional when unsure.",
+      "enabled": true
+    },
+    "dosageDisclaimer": {
+      "title": "Dosage guidance",
+      "body": "Dosage text should be reviewed by a qualified healthcare professional before release.",
+      "enabled": true
+    },
+    "prescriptionDisclaimer": {
+      "title": "Prescription medicines",
+      "body": "Some medicines may require a valid prescription before purchase.",
+      "enabled": true
+    },
+    "emergencyDisclaimer": {
+      "title": "Emergency care",
+      "body": "This app is not for medical emergencies. Contact local emergency services immediately in an emergency.",
+      "enabled": true
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "body": "",
+      "enabled": false
+    },
+    "termsOfUse": {
+      "title": "Terms of Use",
+      "body": "",
+      "enabled": false
+    }
+  }
+}

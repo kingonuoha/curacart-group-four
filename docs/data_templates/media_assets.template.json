@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "mediaAssets": [
+    {
+      "id": "asset_logo_primary",
+      "type": "brand_logo",
+      "path": "assets/images/brand/cura_cart_logo.png",
+      "altText": "Cura Cart medical cross logo",
+      "sourceOwner": "internal",
+      "license": "owned",
+      "enabled": true
+    },
+    {
+      "id": "asset_onboarding_browse",
+      "type": "illustration",
+      "path": "assets/images/illustrations/onboarding_browse.png",
+      "altText": "Person browsing medicines",
+      "sourceOwner": "internal",
+      "license": "owned",
+      "enabled": true
+    },
+    {
+      "id": "asset_empty_orders",
+      "type": "illustration",
+      "path": "assets/images/illustrations/empty_orders.png",
+      "altText": "Clipboard receipt illustration",
+      "sourceOwner": "internal",
+      "license": "owned",
+      "enabled": true
+    },
+    {
+      "id": "asset_med_paracetamol_500",
+      "type": "medicine_image",
+      "path": "assets/images/medicines/paracetamol_500.png",
+      "altText": "Paracetamol 500mg medicine bottle and tablets",
+      "sourceOwner": "internal",
+      "license": "owned",
+      "enabled": true
+    },
+    {
+      "id": "asset_med_vitamin_c_1000",
+      "type": "medicine_image",
+      "path": "assets/images/medicines/vitamin_c_1000.png",
+      "altText": "Vitamin C 1000mg bottle",
+      "sourceOwner": "internal",
+      "license": "owned",
+      "enabled": true
+    }
+  ]
+}
