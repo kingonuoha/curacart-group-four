@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CuraCare - Empty Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#002118",
+                    "surface-dim": "#cfdaf1",
+                    "primary-fixed-dim": "#8bcff2",
+                    "on-primary-container": "#bce7ff",
+                    "surface": "#f9f9ff",
+                    "surface-bright": "#f9f9ff",
+                    "primary": "#00526d",
+                    "on-surface-variant": "#40484d",
+                    "on-secondary-container": "#00725a",
+                    "on-primary-fixed": "#001e2b",
+                    "surface-tint": "#106685",
+                    "surface-container-highest": "#d8e3fa",
+                    "on-background": "#111c2c",
+                    "secondary-container": "#72fad1",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#70787e",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#bfc8c9",
+                    "on-tertiary-fixed-variant": "#404849",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f0f3ff",
+                    "on-surface": "#111c2c",
+                    "on-error": "#ffffff",
+                    "secondary": "#006b54",
+                    "secondary-fixed": "#72fad1",
+                    "inverse-on-surface": "#ebf1ff",
+                    "tertiary-fixed": "#dbe4e5",
+                    "surface-variant": "#d8e3fa",
+                    "inverse-surface": "#263142",
+                    "outline-variant": "#bfc8ce",
+                    "tertiary-container": "#5c6566",
+                    "surface-container-high": "#dee8ff",
+                    "primary-container": "#1a6b8a",
+                    "on-primary-fixed-variant": "#004d66",
+                    "primary-fixed": "#c0e8ff",
+                    "on-tertiary-fixed": "#151d1e",
+                    "on-tertiary-container": "#d9e2e3",
+                    "on-secondary-fixed-variant": "#00513f",
+                    "error": "#ba1a1a",
+                    "background": "#f9f9ff",
+                    "secondary-fixed-dim": "#52ddb5",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#444d4e",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#e7eeff",
+                    "inverse-primary": "#8bcff2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "md": "24px",
+                    "gutter": "20px",
+                    "xl": "64px",
+                    "margin-mobile": "16px",
+                    "lg": "40px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "display-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md text-body-md antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile h-16 w-full max-w-[1280px] mx-auto">
+<button class="text-primary hover:bg-surface-container-low transition-colors rounded-full p-2 active:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="arrow_back" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary text-center flex-1">My Cart</h1>
+<button class="text-primary hover:bg-surface-container-low transition-colors rounded-full p-2 active:opacity-80 transition-opacity invisible">
+<span class="material-symbols-outlined" data-icon="shopping_cart" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col items-center justify-center px-margin-mobile pt-16 pb-20 w-full max-w-[1280px] mx-auto">
+<div class="flex flex-col items-center text-center max-w-sm">
+<!-- Illustration Area -->
+<div class="w-48 h-48 mb-8 relative flex items-center justify-center rounded-full bg-surface-container-low">
+<span class="material-symbols-outlined text-[80px] text-primary/40" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/5 to-transparent rounded-full mix-blend-multiply"></div>
+</div>
+<!-- Typography -->
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-xs">Your cart is empty</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg px-4">Browse medicines and add items to your cart</p>
+<!-- Action -->
+<button class="h-12 px-8 rounded-full border-2 border-primary text-primary font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-all active:scale-95 flex items-center justify-center gap-2">
+                Start Shopping
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-2 px-margin-mobile bg-surface shadow-sm border-t border-outline-variant/10 z-50 md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:bg-surface-container-high transition-all active:scale-95 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:bg-surface-container-high transition-all active:scale-95 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="medical_services" style="font-variation-settings: 'FILL' 0;">medical_services</span>
+<span class="font-label-sm text-label-sm">Catalog</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-5 py-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="receipt_long" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label-sm text-label-sm">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:bg-surface-container-high transition-all active:scale-95 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+</body></html>

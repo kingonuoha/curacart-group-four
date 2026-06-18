@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CuraCare - Medicine Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed": "#72fad1",
+                        "inverse-on-surface": "#ebf1ff",
+                        "secondary": "#006b54",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#c0e8ff",
+                        "tertiary-container": "#5c6566",
+                        "surface-container-high": "#dee8ff",
+                        "primary-container": "#1a6b8a",
+                        "on-primary-fixed-variant": "#004d66",
+                        "tertiary-fixed": "#dbe4e5",
+                        "surface-variant": "#d8e3fa",
+                        "inverse-surface": "#263142",
+                        "outline-variant": "#bfc8ce",
+                        "on-tertiary-container": "#d9e2e3",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9ff",
+                        "on-tertiary-fixed": "#151d1e",
+                        "inverse-primary": "#8bcff2",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#e7eeff",
+                        "tertiary": "#444d4e",
+                        "secondary-fixed-dim": "#52ddb5",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#cfdaf1",
+                        "primary-fixed-dim": "#8bcff2",
+                        "on-primary-container": "#bce7ff",
+                        "surface": "#f9f9ff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#002118",
+                        "on-background": "#111c2c",
+                        "primary": "#00526d",
+                        "on-surface-variant": "#40484d",
+                        "on-secondary-container": "#00725a",
+                        "on-primary-fixed": "#001e2b",
+                        "surface-tint": "#106685",
+                        "surface-container-highest": "#d8e3fa",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed-dim": "#bfc8c9",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#70787e",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#72fad1",
+                        "on-surface": "#111c2c",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f0f3ff",
+                        "on-tertiary-fixed-variant": "#404849"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "sm": "12px",
+                        "xs": "4px",
+                        "margin-desktop": "80px",
+                        "xl": "64px",
+                        "margin-mobile": "16px",
+                        "lg": "40px",
+                        "base": "8px",
+                        "md": "24px",
+                        "gutter": "20px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-md": ["Be Vietnam Pro"],
+                        "headline-lg": ["Be Vietnam Pro"],
+                        "label-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"]
+                    },
+                    fontSize: {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background antialiased min-h-screen flex flex-col relative pb-32">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface flex justify-between items-center w-full px-margin-mobile h-16 sticky top-0 z-40">
+<button aria-label="Back" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 active:scale-95 text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim text-center flex-1 mx-4 truncate">Medicine Details</h1>
+<button aria-label="Shopping Cart" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors duration-200 active:scale-95 text-on-surface-variant dark:text-on-surface-variant relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2.5 h-2.5 bg-error rounded-full"></span>
+</button>
+</header>
+<main class="flex-1 px-md pt-base flex flex-col gap-lg">
+<!-- Hero Section / Medicine Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_0_rgba(0,0,0,0.04)] p-md flex flex-col items-center gap-md border border-outline-variant/30">
+<div class="w-full aspect-square bg-primary-container/10 rounded-lg flex items-center justify-center p-md">
+<img alt="Paracetamol Tablets Bottle" class="max-w-full max-h-full object-contain drop-shadow-md" data-alt="A clean, brightly lit, high-resolution product shot of a medicine bottle and blister pack of white tablets, resting on a minimalist pristine white surface with soft, diffused ambient shadows. The lighting is high-key and clinical, reflecting a modern healthcare aesthetic. A subtle teal color-wash highlights the background, creating a calm, trusted medical atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGxq0bY8O-Is6A659PWt6jpIwKTQLiCnLl8B63CfCT23jeO4vWBZl5qjiCiCDLi5R1nJx8qMJ8KvzL9geTP5kxlImkGbMxXhbD7Sv2_pzmxf14ya-tFFy1xxbR7iMhpTI7qgXLw3mpbMao9710nm6M7uRg5PcNGFo7PGVn1SSLnkCeHtGpskmzq4TpCVL4Xu5LQc29boXgy5PbjcAjz7UQ-4d9cUOs_rU414TROyIfel2-omoV24ksci73Jx5lM5iHxIacqBeYElA"/>
+</div>
+<div class="flex flex-col items-center gap-xs text-center w-full">
+<div class="flex items-center gap-sm mb-xs">
+<span class="bg-primary-container/20 text-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wide">Pain Relief</span>
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full font-label-sm text-label-sm">In Stock</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background mt-2">Paracetamol 500mg</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">GlaxoSmithKline • 20 Tablets</p>
+</div>
+</section>
+<!-- Pricing & Quantity Core -->
+<section class="flex flex-col gap-md">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">Total Price</span>
+<span class="font-headline-lg text-headline-lg text-primary">₦2,500</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Quantity</span>
+<div class="flex items-center gap-3 bg-surface-container-low rounded-full p-1 border border-outline-variant/30">
+<button aria-label="Decrease quantity" class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-lowest text-primary border border-primary-container/30 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<span class="w-8 text-center font-headline-md text-headline-md text-primary" id="quantity-display">1</span>
+<button aria-label="Increase quantity" class="w-10 h-10 rounded-full flex items-center justify-center bg-secondary text-on-secondary hover:bg-secondary/90 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<hr class="border-outline-variant/20"/>
+<!-- Details Sections -->
+<section class="flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<h3 class="font-headline-md text-headline-md text-on-background">About this medicine</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Paracetamol is a common painkiller used to treat aches and pain. It can also be used to reduce a high temperature. It's available combined with other painkillers and anti-sickness medicines.</p>
+</div>
+<div class="flex flex-col gap-xs mt-sm">
+<h3 class="font-headline-md text-headline-md text-on-background">Dosage</h3>
+<div class="bg-primary-container/5 rounded-lg p-sm border border-primary-container/10 flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary mt-0.5" data-weight="fill">schedule</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Take 1-2 tablets every 4 to 6 hours as needed. Do not exceed 8 tablets in 24 hours.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest shadow-[0_-8px_30px_0_rgba(0,0,0,0.08)] px-md py-md border-t border-outline-variant/10 z-50">
+<div class="flex flex-col gap-sm max-w-[1280px] mx-auto">
+<div class="flex justify-between items-center px-xs">
+<span class="font-body-md text-body-md text-on-surface-variant">Subtotal</span>
+<span class="font-headline-md text-headline-md text-on-background" id="bottom-total">₦2,500</span>
+</div>
+<button class="w-full h-12 bg-primary text-on-primary rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+                Add to Cart
+            </button>
+</div>
+</div>
+<script>
+        // Simple interaction for quantity buttons to show it's alive
+        document.addEventListener('DOMContentLoaded', () => {
+            const minusBtn = document.querySelector('button[aria-label="Decrease quantity"]');
+            const plusBtn = document.querySelector('button[aria-label="Increase quantity"]');
+            const qtyDisplay = document.getElementById('quantity-display');
+            const bottomTotal = document.getElementById('bottom-total');
+            const basePrice = 2500;
+            
+            let qty = 1;
+            
+            const updateDisplay = () => {
+                qtyDisplay.textContent = qty;
+                const total = (basePrice * qty).toLocaleString();
+                bottomTotal.textContent = `₦${total}`;
+                
+                // Dim minus button if at 1
+                if(qty <= 1) {
+                    minusBtn.style.opacity = '0.5';
+                    minusBtn.style.pointerEvents = 'none';
+                } else {
+                    minusBtn.style.opacity = '1';
+                    minusBtn.style.pointerEvents = 'auto';
+                }
+            };
+            
+            minusBtn.addEventListener('click', () => {
+                if(qty > 1) {
+                    qty--;
+                    updateDisplay();
+                }
+            });
+            
+            plusBtn.addEventListener('click', () => {
+                if(qty < 10) { // arbitrary max
+                    qty++;
+                    updateDisplay();
+                }
+            });
+            
+            // Initialize state
+            updateDisplay();
+        });
+    </script>
+</body></html>

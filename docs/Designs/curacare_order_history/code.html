@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CuraCare - My Orders</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100..900&display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#444d4e",
+                        "secondary-fixed-dim": "#52ddb5",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#8bcff2",
+                        "surface-container": "#e7eeff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#151d1e",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9ff",
+                        "on-tertiary-container": "#d9e2e3",
+                        "primary-container": "#1a6b8a",
+                        "on-primary-fixed-variant": "#004d66",
+                        "tertiary-container": "#5c6566",
+                        "surface-container-high": "#dee8ff",
+                        "outline-variant": "#bfc8ce",
+                        "tertiary-fixed": "#dbe4e5",
+                        "surface-variant": "#d8e3fa",
+                        "inverse-surface": "#263142",
+                        "primary-fixed": "#c0e8ff",
+                        "secondary": "#006b54",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#ebf1ff",
+                        "secondary-fixed": "#72fad1",
+                        "surface-container-low": "#f0f3ff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#404849",
+                        "on-surface": "#111c2c",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#70787e",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#72fad1",
+                        "tertiary-fixed-dim": "#bfc8c9",
+                        "surface-bright": "#f9f9ff",
+                        "on-background": "#111c2c",
+                        "surface-tint": "#106685",
+                        "surface-container-highest": "#d8e3fa",
+                        "primary": "#00526d",
+                        "on-surface-variant": "#40484d",
+                        "on-secondary-container": "#00725a",
+                        "on-primary-fixed": "#001e2b",
+                        "surface": "#f9f9ff",
+                        "surface-dim": "#cfdaf1",
+                        "primary-fixed-dim": "#8bcff2",
+                        "on-primary-container": "#bce7ff",
+                        "on-secondary-fixed": "#002118",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "40px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "margin-desktop": "80px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "gutter": "20px",
+                        "md": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Be Vietnam Pro"],
+                        "headline-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "label-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-24 pt-16 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-mobile h-16 bg-surface-container-lowest dark:bg-surface-dim">
+<button aria-label="Menu" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 text-on-surface-variant dark:text-on-surface-variant">
+<span class="material-symbols-outlined">medical_services</span>
+</button>
+<h1 class="font-headline-md text-headline-md-mobile font-bold text-primary dark:text-primary-fixed-dim">CuraCare</h1>
+<button aria-label="Notifications" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 text-on-surface-variant dark:text-on-surface-variant">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-margin-mobile pt-md pb-lg max-w-[1280px] mx-auto w-full md:px-margin-desktop md:grid md:grid-cols-12 md:gap-gutter">
+<!-- Page Context Header -->
+<div class="mb-md md:col-span-12">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface tracking-tight">My Orders</h2>
+</div>
+<!-- Orders List Container -->
+<div class="space-y-sm md:col-span-8 md:col-start-3 lg:col-span-6 lg:col-start-4">
+<!-- Order Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl p-margin-mobile shadow-[0_4px_20px_0_rgba(0,0,0,0.04)] border border-outline-variant/20 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Order #CC-00123</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-xs">June 12, 2026 • 3 items</p>
+</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+                        Delivered
+                    </span>
+</div>
+<div class="flex justify-between items-end mb-sm">
+<span class="font-body-md text-body-md text-on-surface-variant">Total</span>
+<span class="font-headline-md-mobile text-headline-md-mobile text-primary-container font-bold">₦7,500</span>
+</div>
+<hr class="border-t border-outline-variant/30 my-sm"/>
+<a class="flex items-center justify-center w-full py-2 font-label-md text-label-md text-primary-container hover:text-primary transition-colors group" href="#">
+                    View Details
+                    <span class="material-symbols-outlined ml-xs text-[20px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</article>
+<!-- Order Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl p-margin-mobile shadow-[0_4px_20px_0_rgba(0,0,0,0.04)] border border-outline-variant/20 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Order #CC-00124</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-xs">June 14, 2026 • 1 item</p>
+</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">
+                        Processing
+                    </span>
+</div>
+<div class="flex justify-between items-end mb-sm">
+<span class="font-body-md text-body-md text-on-surface-variant">Total</span>
+<span class="font-headline-md-mobile text-headline-md-mobile text-primary-container font-bold">₦2,500</span>
+</div>
+<hr class="border-t border-outline-variant/30 my-sm"/>
+<a class="flex items-center justify-center w-full py-2 font-label-md text-label-md text-primary-container hover:text-primary transition-colors group" href="#">
+                    View Details
+                    <span class="material-symbols-outlined ml-xs text-[20px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</article>
+<!-- Order Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl p-margin-mobile shadow-[0_4px_20px_0_rgba(0,0,0,0.04)] border border-outline-variant/20 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Order #CC-00125</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-xs">May 30, 2026 • 2 items</p>
+</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+                        Delivered
+                    </span>
+</div>
+<div class="flex justify-between items-end mb-sm">
+<span class="font-body-md text-body-md text-on-surface-variant">Total</span>
+<span class="font-headline-md-mobile text-headline-md-mobile text-primary-container font-bold">₦4,800</span>
+</div>
+<hr class="border-t border-outline-variant/30 my-sm"/>
+<a class="flex items-center justify-center w-full py-2 font-label-md text-label-md text-primary-container hover:text-primary transition-colors group" href="#">
+                    View Details
+                    <span class="material-symbols-outlined ml-xs text-[20px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</article>
+</div>
+<!-- Empty State Section (Appears below list for reference as requested) -->
+<div class="mt-xl md:col-span-12 flex flex-col items-center justify-center text-center py-lg bg-surface-container-low rounded-2xl border border-dashed border-outline-variant/50">
+<div class="w-48 h-48 mb-md relative flex items-center justify-center bg-surface-container rounded-full overflow-hidden">
+<img alt="Empty state illustration" class="w-3/4 h-3/4 object-contain opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ-3xfme6ju0O636R99NW_Pam4wifRK5w74WnBkpSzhhGiNlyJSEdZv8Ogk1nrMaHlAqJLl4ay44T1Qp3YtmbX50LxQxUj4SpAiy9kKGFkCTwAQ-gFuuYGV8LgTWCvv_yusNT3q1euy46SU8G8XLnp5wCHLjGFTQ6caFSUcurF82vdE7pgJG9BuSBFMIWhZTwAZCdyJOzFWW-jKaWyd7mi7lY7DEG7X2HGWaUFxUp1bjsxujNblhtuzocc9B4-epyOcbFBdWAV5kY"/>
+</div>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mb-xs">No more orders</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md max-w-[280px]">Your completed orders will appear here once they are processed.</p>
+<button class="h-12 px-6 rounded-full border-2 border-primary-container text-primary-container font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors active:scale-95 duration-150">
+                Shop Now
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface-container-lowest dark:bg-surface-dim shadow-[0_-4px_20px_0_rgba(0,0,0,0.04)] rounded-t-xl pb-6">
+<!-- Inactive Tab: Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-90 duration-200 group">
+<span class="material-symbols-outlined mb-1 group-hover:animate-pulse">home</span>
+<span class="font-label-sm text-[10px] tracking-wide">Home</span>
+</button>
+<!-- Inactive Tab: Catalog -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-90 duration-200 group">
+<span class="material-symbols-outlined mb-1 group-hover:animate-pulse">medication_liquid</span>
+<span class="font-label-sm text-[10px] tracking-wide">Catalog</span>
+</button>
+<!-- Inactive Tab: Cart -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-90 duration-200 group relative">
+<span class="material-symbols-outlined mb-1 group-hover:animate-pulse">shopping_cart</span>
+<span class="font-label-sm text-[10px] tracking-wide">Cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<!-- Active Tab: Profile -->
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 active:scale-90 transition-transform duration-200 shadow-sm">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-[10px] tracking-wide font-bold">Profile</span>
+</button>
+</nav>
+</body></html>

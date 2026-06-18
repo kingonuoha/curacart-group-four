@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CuraCare - Medicines Catalog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#72fad1",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#404849",
+                        "tertiary-fixed-dim": "#bfc8c9",
+                        "tertiary-container": "#5c6566",
+                        "on-background": "#111c2c",
+                        "tertiary": "#444d4e",
+                        "inverse-primary": "#8bcff2",
+                        "on-tertiary-fixed": "#151d1e",
+                        "tertiary-fixed": "#dbe4e5",
+                        "surface-container-low": "#f0f3ff",
+                        "secondary": "#006b54",
+                        "primary-fixed-dim": "#8bcff2",
+                        "surface-container-high": "#dee8ff",
+                        "outline": "#70787e",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "on-primary-container": "#bce7ff",
+                        "primary": "#00526d",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#d8e3fa",
+                        "primary-fixed": "#c0e8ff",
+                        "on-tertiary-container": "#d9e2e3",
+                        "on-primary-fixed-variant": "#004d66",
+                        "on-secondary-container": "#00725a",
+                        "surface-dim": "#cfdaf1",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9ff",
+                        "surface-container": "#e7eeff",
+                        "surface-bright": "#f9f9ff",
+                        "secondary-fixed-dim": "#52ddb5",
+                        "inverse-surface": "#263142",
+                        "on-secondary-fixed": "#002118",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#bfc8ce",
+                        "surface-tint": "#106685",
+                        "primary-container": "#1a6b8a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "on-surface": "#111c2c",
+                        "inverse-on-surface": "#ebf1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#40484d",
+                        "surface-variant": "#d8e3fa",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#72fad1",
+                        "on-primary-fixed": "#001e2b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "20px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "xl": "64px",
+                        "lg": "40px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Be Vietnam Pro"],
+                        "label-md": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Be Vietnam Pro"],
+                        "headline-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-[80px]">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-surface dark:bg-surface flex items-center justify-between px-margin-mobile h-16">
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-low transition-colors rounded-full p-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim">Medicines</h1>
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-low transition-colors rounded-full p-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col px-margin-mobile gap-md mt-sm">
+<!-- Search Bar -->
+<div class="relative w-full shadow-[0_4px_20px_rgba(0,0,0,0.04)] rounded-full bg-surface-container-lowest">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary">search</span>
+<input class="w-full h-12 pl-12 pr-4 rounded-full border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface bg-transparent outline-none transition-all placeholder-on-surface-variant" placeholder="Search medicines..." type="text"/>
+</div>
+<!-- Filter Pills -->
+<div class="flex overflow-x-auto hide-scrollbar gap-sm py-2">
+<button class="flex-shrink-0 px-6 py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary-container transition-transform active:scale-95 shadow-[0_4px_20px_rgba(0,0,0,0.04)]">All</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-primary border border-primary transition-transform active:scale-95">Painkillers</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-primary border border-primary transition-transform active:scale-95">Vitamins</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-primary border border-primary transition-transform active:scale-95">Antibiotics</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-primary border border-primary transition-transform active:scale-95">Skincare</button>
+</div>
+<!-- Medicine Grid -->
+<div class="grid grid-cols-2 gap-[12px] pb-lg">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col overflow-hidden">
+<div class="h-32 w-full bg-surface-variant flex items-center justify-center relative">
+<img alt="Medicine" class="w-full h-full object-cover" data-alt="A clean, modern product shot of a white medicine bottle against a soft light blue background. The lighting is bright and clinical, emphasizing purity and pharmaceutical precision. A subtle shadow drops beneath the bottle, aligning with a high-end, minimalist healthcare app aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWyJVU_e8D4yXf42XfFg0OVlJThJkuga3ExAfvEHNWWuF9_lrd8piBajqX9hVdYwtdMFPU_Sta5Cf9oLPgWt807BMKh4x9FTjOzNKENGahf9QB9dmNFxWaNuXNqFBEpPD_L1Ra13LQ_OLsY8UCyAosdaEIh34RrVrb2jkDB4qaB5ylz4Zlj2RnRiIgfEvIGYzUsperOxxrMyshFNbhENwWmk7X9uJ0WnTR4fXA4RBnhnOEJWblsA8s5ELOGAiSWh8BkhjgbQ06F6s"/>
+<div class="absolute top-2 right-2 bg-inverse-primary text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm">Pain Relief</div>
+</div>
+<div class="p-sm flex flex-col gap-1 flex-1">
+<h3 class="font-label-md text-label-md text-on-surface truncate">Paracetamol 500mg</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tablet • 10s</p>
+<div class="mt-auto flex items-center justify-between pt-2">
+<span class="font-label-md text-label-md text-primary font-bold">$4.50</span>
+<button class="bg-secondary text-on-secondary rounded-full w-8 h-8 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col overflow-hidden">
+<div class="h-32 w-full bg-surface-variant flex items-center justify-center relative">
+<img alt="Medicine" class="w-full h-full object-cover" data-alt="A premium glass bottle of vitamins with a bright yellow label, sitting on a pristine white surface. Soft ambient light creates gentle reflections on the glass. The composition is minimalist and modern, fitting perfectly within a clean, health-focused digital interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD39CPUW28aziBBdI0zNHGlpig-eHKc4rhU265ikDkiVhYCRXW5UhABVabzp_Hv6hroGzLLgIg2JIR0c2Xdl3JSpvTIAZ8K2fFLOsU5F8Amot6DquMT2j_7oLJUrX7weLDavD6gp7VyhdWtC54131L9wh5lZ5z-a1ELf5s7if-DIkYwC2hVGIHnO9SOIgHPDQC26ZRk4QbriHg1T_cv2uANBAs1tjpFNB3QuXYSZFXgLQZX6muGqW9zYh_6ELaUChCzXKuptj1Mr8"/>
+<div class="absolute top-2 right-2 bg-inverse-primary text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm">Vitamins</div>
+</div>
+<div class="p-sm flex flex-col gap-1 flex-1">
+<h3 class="font-label-md text-label-md text-on-surface truncate">Vitamin C 1000mg</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Capsule • 30s</p>
+<div class="mt-auto flex items-center justify-between pt-2">
+<span class="font-label-md text-label-md text-primary font-bold">$12.00</span>
+<button class="bg-secondary text-on-secondary rounded-full w-8 h-8 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col overflow-hidden">
+<div class="h-32 w-full bg-surface-variant flex items-center justify-center relative">
+<img alt="Medicine" class="w-full h-full object-cover" data-alt="A blister pack of white round pills resting on a light grey background. The lighting is diffused and even, removing harsh shadows to maintain a clean, clinical look. The style conveys trust and pharmaceutical reliability, suitable for a modern healthcare application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMNMBbueyvAUfXgMAndfnaWCifHXF7ctmR5We-KzgFqBztxATTRIlXcCzai5RdQjwfbdOhE2m45n1ZxQqnHbizyVHEmvfz0ZmH-lCZqu3BxdX09UwtbJ6Vsfd_CEmVeTzjVObjIhqL6i_Gk6YNqMpwr-KPDcSp4vP79dx-Ogu0mBR_S6vQDvK_XBeBVMVG9yG6Gy5MSM0Esx1Vwrd0jQM2z6DzODnEtZM76k8yktIT3I1jVESdxg1qiAAocuvAjjemM_tH15DwC6w"/>
+<div class="absolute top-2 right-2 bg-inverse-primary text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm">Antibiotic</div>
+</div>
+<div class="p-sm flex flex-col gap-1 flex-1">
+<h3 class="font-label-md text-label-md text-on-surface truncate">Amoxicillin 250mg</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Capsule • 20s</p>
+<div class="mt-auto flex items-center justify-between pt-2">
+<span class="font-label-md text-label-md text-primary font-bold">$8.20</span>
+<button class="bg-secondary text-on-secondary rounded-full w-8 h-8 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col overflow-hidden">
+<div class="h-32 w-full bg-surface-variant flex items-center justify-center relative">
+<img alt="Medicine" class="w-full h-full object-cover" data-alt="A sleek, minimalist tube of skincare ointment on a clean white surface with a hint of soft teal accent lighting. The composition feels premium and soothing, perfectly matching a high-end dermatological product within a modern healthcare app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBOy9w2ztR8AteS8U-IgdjVqW9M4f5kP644LqP-kQrtxzfiWsBI4ntvc50S3bdkzdoh1gko1dzYQrxQCTFL8tEGEN--w6ZMRMwTXNAPhLV5oOLvRZd99J2AdCR0r-O4Ivs0kBgIypTP84gYMnisSQyK4nM7psP0inoEYX9ZDMU8sjSkjeJrmTQa54xa1ABFZy7SZplyRRycIN9TWnMMhkreYbxERZvHyGTDrhLFWuuHbzShZ6GRy8aeXvx3esQbpyRethHBJpzypI"/>
+<div class="absolute top-2 right-2 bg-inverse-primary text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm">Skincare</div>
+</div>
+<div class="p-sm flex flex-col gap-1 flex-1">
+<h3 class="font-label-md text-label-md text-on-surface truncate">Hydrocortisone 1%</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Cream • 15g</p>
+<div class="mt-auto flex items-center justify-between pt-2">
+<span class="font-label-md text-label-md text-primary font-bold">$6.50</span>
+<button class="bg-secondary text-on-secondary rounded-full w-8 h-8 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col overflow-hidden">
+<div class="h-32 w-full bg-surface-variant flex items-center justify-center relative">
+<img alt="Medicine" class="w-full h-full object-cover" data-alt="A blue asthma inhaler standing upright against a soft, bright white background. The image is crisp and clinical, emphasizing respiratory health. The minimalist setting and even lighting align with a modern, professional pharmacy application design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUNIRLv8lsorymncUpmE5leamtbgcr4e0Cs_baH4eEP2TyvEXn7_FmbsxUW_hpfsKZSUjVZzohfsvFqGcGkgExAVA0OmJF7GG5ODlm2fVpKjVU911OxuGa4nFYHaKyYUveqyvR7cVUr1GAfwt72rQcJOT9efs6Nmdp2N6y0ju5lAIHdzMBJTzIX8ejBEiyL02KjncWdFiUTwygeknZofUv2KNZVJ6zTxUykQKa-v1K1QQOOPG4RLsogo-UsAOQSbALwP12XSRss4c"/>
+<div class="absolute top-2 right-2 bg-inverse-primary text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm">Respiratory</div>
+</div>
+<div class="p-sm flex flex-col gap-1 flex-1">
+<h3 class="font-label-md text-label-md text-on-surface truncate">Salbutamol Inhaler</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Inhaler • 200 doses</p>
+<div class="mt-auto flex items-center justify-between pt-2">
+<span class="font-label-md text-label-md text-primary font-bold">$15.00</span>
+<button class="bg-secondary text-on-secondary rounded-full w-8 h-8 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col overflow-hidden">
+<div class="h-32 w-full bg-surface-variant flex items-center justify-center relative">
+<img alt="Medicine" class="w-full h-full object-cover" data-alt="A small amber glass bottle with a dropper, typically used for liquid supplements or ear drops, set against a pristine, light-mode background. The aesthetic is clean, trusting, and deeply connected to a professional clinical standard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Bg7tNoFNnA6UURgx4ucB5i2XU6P_SFP3aNrDFMnA6eheDUUWUgbSRQZcQ8-fMZapHsgHR67yY6yL6RPZRXt9I39nq0C7rqHAisjl08n9-sIvnCL-yBxlqqY8IQw7Y-OCQNLdd0b5XUhAWL7cPkMUMLhYThxiEkhljxvH4AN1Dq6fQjwMkahWqTlrLHfXDKEnAiyrATRdC4ChM9SYHxgcPwEonT1Voe3-mOLpz_S69Qd810fdX8ufO9AXFm-_BFKD9n-lPmItG2I"/>
+<div class="absolute top-2 right-2 bg-inverse-primary text-on-primary-container px-2 py-1 rounded-full font-label-sm text-label-sm">Eye &amp; Ear</div>
+</div>
+<div class="p-sm flex flex-col gap-1 flex-1">
+<h3 class="font-label-md text-label-md text-on-surface truncate">Chloramphenicol</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Eye Drops • 10ml</p>
+<div class="mt-auto flex items-center justify-between pt-2">
+<span class="font-label-md text-label-md text-primary font-bold">$5.80</span>
+<button class="bg-secondary text-on-secondary rounded-full w-8 h-8 flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center bg-surface dark:bg-surface px-4 pb-safe z-50 h-[80px] md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors active:scale-95 transition-transform w-16">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-container text-on-secondary-container dark:text-on-secondary-container rounded-full px-5 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-label-sm text-label-sm">Catalog</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors active:scale-95 transition-transform w-16 relative">
+<span class="material-symbols-outlined mb-1">shopping_cart</span>
+<span class="font-label-sm text-label-sm">Cart</span>
+<span class="absolute top-0 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors active:scale-95 transition-transform w-16">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</button>
+</nav>
+</body></html>

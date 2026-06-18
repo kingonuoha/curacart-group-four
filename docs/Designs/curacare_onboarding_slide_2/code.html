@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CuraCare - Onboarding Step 2</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#72fad1",
+                    "secondary": "#006b54",
+                    "on-surface": "#111c2c",
+                    "surface-container": "#e7eeff",
+                    "secondary-fixed-dim": "#52ddb5",
+                    "primary-fixed": "#c0e8ff",
+                    "outline-variant": "#bfc8ce",
+                    "on-tertiary-fixed-variant": "#404849",
+                    "inverse-primary": "#8bcff2",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#263142",
+                    "background": "#f9f9ff",
+                    "surface": "#f9f9ff",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#40484d",
+                    "tertiary-fixed": "#dbe4e5",
+                    "surface-variant": "#d8e3fa",
+                    "on-primary-fixed-variant": "#004d66",
+                    "surface-container-highest": "#d8e3fa",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#5c6566",
+                    "on-secondary-fixed-variant": "#00513f",
+                    "on-primary-container": "#bce7ff",
+                    "primary": "#00526d",
+                    "tertiary": "#444d4e",
+                    "on-tertiary-container": "#d9e2e3",
+                    "surface-tint": "#106685",
+                    "surface-container-high": "#dee8ff",
+                    "primary-fixed-dim": "#8bcff2",
+                    "outline": "#70787e",
+                    "on-secondary-fixed": "#002118",
+                    "tertiary-fixed-dim": "#bfc8c9",
+                    "surface-container-low": "#f0f3ff",
+                    "surface-bright": "#f9f9ff",
+                    "on-secondary-container": "#00725a",
+                    "surface-dim": "#cfdaf1",
+                    "inverse-on-surface": "#ebf1ff",
+                    "primary-container": "#1a6b8a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#151d1e",
+                    "secondary-container": "#72fad1",
+                    "on-background": "#111c2c",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#001e2b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "64px",
+                    "sm": "12px",
+                    "gutter": "20px",
+                    "margin-desktop": "80px",
+                    "base": "8px",
+                    "lg": "40px",
+                    "margin-mobile": "16px",
+                    "md": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "headline-lg": [
+                            "Be Vietnam Pro"
+                    ],
+                    "body-md": [
+                            "Be Vietnam Pro"
+                    ],
+                    "body-lg": [
+                            "Be Vietnam Pro"
+                    ],
+                    "label-md": [
+                            "Be Vietnam Pro"
+                    ],
+                    "label-sm": [
+                            "Be Vietnam Pro"
+                    ],
+                    "display-lg": [
+                            "Be Vietnam Pro"
+                    ],
+                    "headline-lg-mobile": [
+                            "Be Vietnam Pro"
+                    ],
+                    "headline-md": [
+                            "Be Vietnam Pro"
+                    ]
+            },
+            "fontSize": {
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #F5F9FA;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- Main Canvas -->
+<main class="flex-1 flex flex-col items-center max-w-[1280px] mx-auto w-full relative">
+<!-- Hero Illustration Area (Top 50%) -->
+<section class="w-full h-[50vh] min-h-[300px] flex items-center justify-center pt-8 pb-4 px-md">
+<div class="w-full max-w-sm h-full relative flex items-center justify-center">
+<!-- Using the provided placeholder exactly as requested. Background size contain to ensure the illustration fits beautifully. -->
+<div class="w-full h-full bg-contain bg-no-repeat bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdoJ-qXWTSYvVOtmpT7NNOhvqZdhC_iX7MqnYXdJ1KZ5_Fagz9-oWeYGwULTsNFhx62jNNCLtlsdsaqHhQ0h5HcZEdUBbQLMxcoIDQWrZa-29xbEuku7E500JCGJPV-ZylLLDJ0oQvLIQH6vNAMpoGM6JiMhapwSc12-kBbL5BeOshciUjA0eQLmtmS_3z1e_P9Owu0_SmSS8vOFrkVGRP3RNiK3XvF4bAC_cAaVqrkTQSBuZPslS3mFyJtfTwHvTeYlnPX27a4ko');"></div>
+</div>
+</section>
+<!-- Content Area -->
+<section class="w-full flex-1 flex flex-col px-md pb-12 pt-8 max-w-md mx-auto">
+<!-- Progress Indicator -->
+<div class="flex items-center justify-center gap-2 mb-10">
+<div class="w-2 h-2 rounded-full bg-outline-variant/50 transition-all duration-300"></div>
+<div class="w-6 h-2 rounded-full bg-primary-container transition-all duration-300 shadow-sm"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant/50 transition-all duration-300"></div>
+</div>
+<!-- Text Content -->
+<div class="text-center mb-auto flex flex-col gap-4">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-[#1C2B33]">
+                    Find medicines instantly
+                </h1>
+<p class="font-body-md text-body-md text-[#1C2B33]/60 max-w-xs mx-auto">
+                    Browse hundreds of medicines by category, search by name, and get what you need fast.
+                </p>
+</div>
+<!-- Bottom Actions -->
+<div class="w-full flex flex-col gap-6 mt-12">
+<button class="w-full h-12 bg-primary-container text-on-primary rounded-full font-label-md text-label-md flex items-center justify-center shadow-sm hover:shadow-md hover:bg-primary transition-all duration-300 active:scale-[0.98]">
+                    Next
+                </button>
+<button class="w-full font-label-md text-label-md text-primary-container/80 hover:text-primary transition-colors duration-200">
+                    Skip
+                </button>
+</div>
+</section>
+</main>
+</body></html>
