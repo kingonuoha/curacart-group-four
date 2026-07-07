@@ -1,30 +1,32 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
+import 'package:cura_cart/core/models/app_models.dart';
+import 'package:cura_cart/core/utils/currency_formatter.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:cura_cart/main.dart';
-
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('medicine model serializes from and to json', () {
+    final medicine = Medicine.fromJson(const {
+      'id': 'med_test',
+      'name': 'Test Medicine',
+      'categoryId': 'pain_relief',
+      'category': 'Pain Relief',
+      'form': 'Tablet',
+      'packSize': '10 Tablets',
+      'manufacturer': 'Cura Labs',
+      'price': 2500,
+      'stockStatus': 'In Stock',
+      'description': 'A demo medicine.',
+      'dosage': 'Use as directed.',
+      'isPopular': true,
+      'icon': 'pill',
+    });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    expect(medicine.name, 'Test Medicine');
+    expect(medicine.toJson()['price'], 2500);
+    expect(medicine.toJson()['isPopular'], true);
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  test('naira formatter adds currency and separators', () {
+    expect(formatNaira(2500), '₦2,500');
+    expect(formatNaira(12000), '₦12,000');
   });
 }
